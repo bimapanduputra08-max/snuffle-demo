@@ -22,10 +22,39 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/svg+xml" href="/snuffle-demo/favicon.svg" />
-    <script type="module" crossorigin src="/snuffle-demo/assets/tokens-0L2b6AcW.js"></script>
-    <script type="module" crossorigin src="/snuffle-demo/assets/main-DxwvKuna.js"></script>
+    <!-- ganti domain setelah deploy -->
+    <link rel="canonical" href="https://example.com/about/" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LocalBusiness", "PetGroomer"],
+      "name": "Snuffle",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "109 Wells Park Road",
+        "addressLocality": "London",
+        "postalCode": "SE26 6AD",
+        "addressCountry": "GB"
+      },
+      "telephone": "+44 20 3343 7419",
+      "email": "info@snuffledogcafe.com",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "07:30", "closes": "15:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "07:30", "closes": "15:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:30", "closes": "21:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "19:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:30", "closes": "14:30" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/snuffle_dogcafe/"
+      ],
+      "url": "https://example.com/"
+    }
+    </script>
+    <script type="module" crossorigin src="/snuffle-demo/assets/tokens-D8Iywhca.js"></script>
+    <script type="module" crossorigin src="/snuffle-demo/assets/main-BYRKJbNj.js"></script>
     <link rel="stylesheet" crossorigin href="/snuffle-demo/assets/tokens-BMZtyafG.css">
-    <link rel="stylesheet" crossorigin href="/snuffle-demo/assets/main-Btz5wvuq.css">
+    <link rel="stylesheet" crossorigin href="/snuffle-demo/assets/main-Bt34b3t_.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -41,18 +70,18 @@
             <h1 class="hero__title" id="hero-title">Made for dogs, and the people who love them</h1>
             <p class="hero__lead">Snuffle is a dog grooming salon, café and pet shop in one — a place where dogs are welcome everywhere and everyone's a regular.</p>
             <div class="hero__actions">
-              <a class="btn btn--primary" href="/snuffle-demo/contact/">Book a groom</a>
+              <a class="btn btn--primary" href="/snuffle-demo/book/">Book a groom</a>
               <a class="btn btn--light" href="#story">Our story</a>
             </div>
           </div>
-          <img class="hero__photo" src="/snuffle-demo/img/about-01-dog-snuffle-summer-bbq-682x1024.webp" alt="A dog enjoying a summer barbecue at Snuffle" width="682" height="1024" />
+          <img class="hero__photo" src="/snuffle-demo/img/about-01-dog-snuffle-summer-bbq-682x1024-480.webp" srcset="/snuffle-demo/img/about-01-dog-snuffle-summer-bbq-682x1024-480.webp 480w" sizes="(max-width: 768px) 90vw, 540px" alt="A dog enjoying a summer barbecue at Snuffle" width="682" height="1024" fetchpriority="high" decoding="async" />
         </div>
       </section>
 
       <!-- 2. Story -->
       <section class="section" id="story" aria-labelledby="story-title">
         <div class="container split">
-          <img class="split__photo" src="/snuffle-demo/img/about-07-snuffle-outside-wells-park-road.webp" alt="Outside Snuffle on Wells Park Road, Sydenham" width="1219" height="833" />
+          <img class="split__photo" src="/snuffle-demo/img/about-07-snuffle-outside-wells-park-road-720.webp" srcset="/snuffle-demo/img/about-07-snuffle-outside-wells-park-road-480.webp 480w, /snuffle-demo/img/about-07-snuffle-outside-wells-park-road-720.webp 720w, /snuffle-demo/img/about-07-snuffle-outside-wells-park-road-1080.webp 1080w" sizes="(max-width: 768px) 100vw, 565px" alt="Outside Snuffle on Wells Park Road, Sydenham" width="1219" height="833" loading="lazy" decoding="async" />
           <div class="split__copy">
             <p class="eyebrow">Our story</p>
             <h2 class="h2" id="story-title">From an old pub to Sydenham's dog-friendly home</h2>
@@ -103,9 +132,9 @@
             <h2 class="h2" id="hello-title">Come and say hello</h2>
           </div>
           <div class="gallery gallery--wide gallery--3">
-            <img class="gallery__item" src="/snuffle-demo/img/about-02-silvia-snuffle-garden.webp" alt="Silvia in the garden at Snuffle" width="1660" height="928" loading="lazy" />
-            <img class="gallery__item" src="/snuffle-demo/img/about-04-snuffle-cafe-counter-1024x704.webp" alt="The counter at the Snuffle café" width="1024" height="704" loading="lazy" />
-            <img class="gallery__item" src="/snuffle-demo/img/about-05-snuffle-dog-show-winner-1024x683.webp" alt="A winner at the Sydenham Wells Park Dog Show" width="1024" height="683" loading="lazy" />
+            <img class="gallery__item" src="/snuffle-demo/img/about-02-silvia-snuffle-garden-720.webp" srcset="/snuffle-demo/img/about-02-silvia-snuffle-garden-480.webp 480w, /snuffle-demo/img/about-02-silvia-snuffle-garden-720.webp 720w, /snuffle-demo/img/about-02-silvia-snuffle-garden-1080.webp 1080w" sizes="(max-width: 768px) 45vw, 300px" alt="Silvia in the garden at Snuffle" width="1660" height="928" data-full="/snuffle-demo/img/about-02-silvia-snuffle-garden.webp" loading="lazy" decoding="async" />
+            <img class="gallery__item" src="/snuffle-demo/img/about-04-snuffle-cafe-counter-1024x704-720.webp" srcset="/snuffle-demo/img/about-04-snuffle-cafe-counter-1024x704-480.webp 480w, /snuffle-demo/img/about-04-snuffle-cafe-counter-1024x704-720.webp 720w" sizes="(max-width: 768px) 45vw, 300px" alt="The counter at the Snuffle café" width="1024" height="704" data-full="/snuffle-demo/img/about-04-snuffle-cafe-counter-1024x704.webp" loading="lazy" decoding="async" />
+            <img class="gallery__item" src="/snuffle-demo/img/about-05-snuffle-dog-show-winner-1024x683-720.webp" srcset="/snuffle-demo/img/about-05-snuffle-dog-show-winner-1024x683-480.webp 480w, /snuffle-demo/img/about-05-snuffle-dog-show-winner-1024x683-720.webp 720w" sizes="(max-width: 768px) 45vw, 300px" alt="A winner at the Sydenham Wells Park Dog Show" width="1024" height="683" data-full="/snuffle-demo/img/about-05-snuffle-dog-show-winner-1024x683.webp" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -119,7 +148,7 @@
               <p class="cta__lead">We'd love to meet you — and your dog.</p>
             </div>
             <div class="hero__actions">
-              <a class="btn btn--primary" href="/snuffle-demo/contact/">Book a groom</a>
+              <a class="btn btn--primary" href="/snuffle-demo/book/">Book a groom</a>
               <a class="btn btn--light" href="/snuffle-demo/contact/">Get in touch</a>
             </div>
           </div>

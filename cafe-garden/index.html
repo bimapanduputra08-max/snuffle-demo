@@ -22,10 +22,39 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/svg+xml" href="/snuffle-demo/favicon.svg" />
-    <script type="module" crossorigin src="/snuffle-demo/assets/tokens-0L2b6AcW.js"></script>
-    <script type="module" crossorigin src="/snuffle-demo/assets/main-DxwvKuna.js"></script>
+    <!-- ganti domain setelah deploy -->
+    <link rel="canonical" href="https://example.com/cafe-garden/" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["LocalBusiness", "PetGroomer"],
+      "name": "Snuffle",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "109 Wells Park Road",
+        "addressLocality": "London",
+        "postalCode": "SE26 6AD",
+        "addressCountry": "GB"
+      },
+      "telephone": "+44 20 3343 7419",
+      "email": "info@snuffledogcafe.com",
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "07:30", "closes": "15:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "07:30", "closes": "15:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "07:30", "closes": "21:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "19:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "09:30", "closes": "14:30" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/snuffle_dogcafe/"
+      ],
+      "url": "https://example.com/"
+    }
+    </script>
+    <script type="module" crossorigin src="/snuffle-demo/assets/tokens-D8Iywhca.js"></script>
+    <script type="module" crossorigin src="/snuffle-demo/assets/main-BYRKJbNj.js"></script>
     <link rel="stylesheet" crossorigin href="/snuffle-demo/assets/tokens-BMZtyafG.css">
-    <link rel="stylesheet" crossorigin href="/snuffle-demo/assets/main-Btz5wvuq.css">
+    <link rel="stylesheet" crossorigin href="/snuffle-demo/assets/main-Bt34b3t_.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -45,9 +74,17 @@
               <a class="btn btn--light" href="#visit">Opening times</a>
             </div>
           </div>
-          <img class="hero__photo" src="/snuffle-demo/img/cafe-03-baked-eggs-sourdough-snuffle-cafe.webp" alt="Baked eggs on sourdough served at the Snuffle café in Sydenham" width="1200" height="1600" />
+          <img class="hero__photo" src="/snuffle-demo/img/cafe-03-baked-eggs-sourdough-snuffle-cafe-720.webp" srcset="/snuffle-demo/img/cafe-03-baked-eggs-sourdough-snuffle-cafe-480.webp 480w, /snuffle-demo/img/cafe-03-baked-eggs-sourdough-snuffle-cafe-720.webp 720w, /snuffle-demo/img/cafe-03-baked-eggs-sourdough-snuffle-cafe-1080.webp 1080w" sizes="(max-width: 768px) 90vw, 540px" alt="Baked eggs on sourdough served at the Snuffle café in Sydenham" width="1200" height="1600" fetchpriority="high" decoding="async" />
         </div>
       </section>
+
+      <!-- On-page nav (café page only) -->
+      <nav class="page-nav" aria-label="Café page sections">
+        <div class="container page-nav__inner">
+          <a class="page-nav__link" href="#menu">Menu</a>
+          <a class="page-nav__link" href="#visit">Opening times</a>
+        </div>
+      </nav>
 
       <!-- 2. Trust strip -->
       <section class="trust" aria-label="Why visit the Snuffle café">
@@ -74,7 +111,7 @@
       <!-- 3. Seriously good coffee -->
       <section class="section" aria-labelledby="coffee-title">
         <div class="container split">
-          <img class="split__photo" src="/snuffle-demo/img/cafe-06-red-brick-coffee-snuffle-1536x1152.webp" alt="Red Brick espresso being poured at the Snuffle café" width="1536" height="1152" />
+          <img class="split__photo" src="/snuffle-demo/img/cafe-06-red-brick-coffee-snuffle-1536x1152-720.webp" srcset="/snuffle-demo/img/cafe-06-red-brick-coffee-snuffle-1536x1152-480.webp 480w, /snuffle-demo/img/cafe-06-red-brick-coffee-snuffle-1536x1152-720.webp 720w, /snuffle-demo/img/cafe-06-red-brick-coffee-snuffle-1536x1152-1080.webp 1080w" sizes="(max-width: 768px) 100vw, 565px" alt="Red Brick espresso being poured at the Snuffle café" width="1536" height="1152" loading="lazy" decoding="async" />
           <div class="split__copy">
             <p class="eyebrow">The coffee</p>
             <h2 class="h2" id="coffee-title">Seriously good coffee, made to Italian standards</h2>
@@ -87,7 +124,7 @@
       <!-- 4. Somewhere your dog can relax -->
       <section class="section" aria-labelledby="garden-title">
         <div class="container split split--flip">
-          <img class="split__photo" src="/snuffle-demo/img/cafe-04-busy-dog-garden-snuffle.webp" alt="Dogs playing in the enclosed garden at Snuffle" width="1661" height="928" />
+          <img class="split__photo" src="/snuffle-demo/img/cafe-04-busy-dog-garden-snuffle-720.webp" srcset="/snuffle-demo/img/cafe-04-busy-dog-garden-snuffle-480.webp 480w, /snuffle-demo/img/cafe-04-busy-dog-garden-snuffle-720.webp 720w, /snuffle-demo/img/cafe-04-busy-dog-garden-snuffle-1080.webp 1080w" sizes="(max-width: 768px) 100vw, 565px" alt="Dogs playing in the enclosed garden at Snuffle" width="1661" height="928" loading="lazy" decoding="async" />
           <div class="split__copy">
             <p class="eyebrow">The garden</p>
             <h2 class="h2" id="garden-title">Somewhere your dog can actually relax</h2>
@@ -113,18 +150,40 @@
             <article class="menu-card">
               <span class="menu-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a3 3 0 010 6h-1M3 8h14v9a3 3 0 01-3 3H6a3 3 0 01-3-3V8zM6 2v2M10 2v2M14 2v2"></path></svg></span>
               <h3 class="menu-card__title">Coffee &amp; drinks</h3>
-              <p class="menu-card__text">Square Mile's Red Brick espresso, from flat whites and lattes to mochas and iced shakeratos. Plus teas, organic Italian sodas and juices.</p>
+              <p class="menu-card__text">Square Mile's Red Brick espresso, from flat whites and lattes to mocha and batch brew.</p>
+              <ul class="menu-items">
+                <li>Espresso</li>
+                <li>Flat white</li>
+                <li>Latte</li>
+                <li>Batch brew</li>
+              </ul>
             </article>
             <article class="menu-card">
               <span class="menu-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h16a1 1 0 011 1v4a1 1 0 01-1 1H4a1 1 0 01-1-1V4a1 1 0 011-1zM2 13h20v7a1 1 0 01-1 1H3a1 1 0 01-1-1v-7z"></path></svg></span>
               <h3 class="menu-card__title">Food</h3>
-              <p class="menu-card__text">Pastries and cakes, Italian-style sandwiches and simple, good-quality bites, including plant-based options.</p>
+              <p class="menu-card__text">Pastries and cakes, Italian-style sandwiches and simple, good-quality plates.</p>
+              <ul class="menu-items">
+                <li>Pastries &amp; cakes</li>
+                <li>Italian-style sandwiches</li>
+                <li>Seasonal plates</li>
+                <li>Plant-based options</li>
+              </ul>
             </article>
             <article class="menu-card">
               <span class="menu-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l-1 6a3 3 0 01-3 3H8a3 3 0 01-3-3L6 3zM5 3H2M4 21h16M8 21v-9M16 21v-9"></path></svg></span>
               <h3 class="menu-card__title">Wine &amp; beer</h3>
-              <p class="menu-card__text">A changing list of natural wines and bottled beers. Stay late on Fridays, when we're open until 9pm.</p>
+              <p class="menu-card__text">A changing list of natural wines and bottled beers. Stay late on Fridays.</p>
+              <ul class="menu-items">
+                <li>Natural wines</li>
+                <li>Bottled beers</li>
+                <li>Aperitivo</li>
+              </ul>
             </article>
+          </div>
+
+          <div class="menu-cta">
+            <a class="btn btn--primary" href="https://deliveroo.co.uk/menu/london/upper-sydenham/snuffle-dog-cafe-and-wine-bar" target="_blank" rel="noopener">Lihat menu lengkap &amp; harga terbaru di Deliveroo</a>
+            <a class="btn btn--outline" href="https://wa.me/6285819816379?text=Halo%20Snuffle%2C%20saya%20mau%20tanya%20menu%20hari%20ini." target="_blank" rel="noopener">Tanya menu hari ini</a>
           </div>
         </div>
       </section>
@@ -137,10 +196,10 @@
             <h2 class="h2" id="gallery-title">Pull up a chair</h2>
           </div>
           <div class="gallery gallery--wide">
-            <img class="gallery__item" src="/snuffle-demo/img/cafe-09-snuffle-cafe-interior-1536x1024.webp" alt="Inside the Snuffle café in Sydenham" width="1536" height="1024" loading="lazy" />
-            <img class="gallery__item" src="/snuffle-demo/img/cafe-11-snuffle-cafe-sandwiches-768x1024.webp" alt="Fresh sandwiches at the Snuffle café" width="768" height="1024" loading="lazy" />
-            <img class="gallery__item" src="/snuffle-demo/img/cafe-05-red-brick-coffee-snuffle-1024x768.webp" alt="A coffee on the counter at Snuffle" width="1024" height="768" loading="lazy" />
-            <img class="gallery__item" src="/snuffle-demo/img/cafe-01-baked-eggs-sourdough-snuffle-cafe-1152x1.webp" alt="Baked eggs and sourdough at Snuffle" width="1152" height="1536" loading="lazy" />
+            <img class="gallery__item" src="/snuffle-demo/img/cafe-09-snuffle-cafe-interior-1536x1024-720.webp" srcset="/snuffle-demo/img/cafe-09-snuffle-cafe-interior-1536x1024-480.webp 480w, /snuffle-demo/img/cafe-09-snuffle-cafe-interior-1536x1024-720.webp 720w, /snuffle-demo/img/cafe-09-snuffle-cafe-interior-1536x1024-1080.webp 1080w" sizes="(max-width: 768px) 45vw, 300px" alt="Inside the Snuffle café in Sydenham" width="1536" height="1024" data-full="/snuffle-demo/img/cafe-09-snuffle-cafe-interior-1536x1024.webp" loading="lazy" decoding="async" />
+            <img class="gallery__item" src="/snuffle-demo/img/cafe-11-snuffle-cafe-sandwiches-768x1024-720.webp" srcset="/snuffle-demo/img/cafe-11-snuffle-cafe-sandwiches-768x1024-480.webp 480w, /snuffle-demo/img/cafe-11-snuffle-cafe-sandwiches-768x1024-720.webp 720w" sizes="(max-width: 768px) 45vw, 300px" alt="Fresh sandwiches at the Snuffle café" width="768" height="1024" data-full="/snuffle-demo/img/cafe-11-snuffle-cafe-sandwiches-768x1024.webp" loading="lazy" decoding="async" />
+            <img class="gallery__item" src="/snuffle-demo/img/cafe-05-red-brick-coffee-snuffle-1024x768-720.webp" srcset="/snuffle-demo/img/cafe-05-red-brick-coffee-snuffle-1024x768-480.webp 480w, /snuffle-demo/img/cafe-05-red-brick-coffee-snuffle-1024x768-720.webp 720w" sizes="(max-width: 768px) 45vw, 300px" alt="A coffee on the counter at Snuffle" width="1024" height="768" data-full="/snuffle-demo/img/cafe-05-red-brick-coffee-snuffle-1024x768.webp" loading="lazy" decoding="async" />
+            <img class="gallery__item" src="/snuffle-demo/img/cafe-01-baked-eggs-sourdough-snuffle-cafe-1152x1-720.webp" srcset="/snuffle-demo/img/cafe-01-baked-eggs-sourdough-snuffle-cafe-1152x1-480.webp 480w, /snuffle-demo/img/cafe-01-baked-eggs-sourdough-snuffle-cafe-1152x1-720.webp 720w, /snuffle-demo/img/cafe-01-baked-eggs-sourdough-snuffle-cafe-1152x1-1080.webp 1080w" sizes="(max-width: 768px) 45vw, 300px" alt="Baked eggs and sourdough at Snuffle" width="1152" height="1536" data-full="/snuffle-demo/img/cafe-01-baked-eggs-sourdough-snuffle-cafe-1152x1.webp" loading="lazy" decoding="async" />
           </div>
         </div>
       </section>
@@ -148,7 +207,7 @@
       <!-- 7. Café by day, wine bar by night -->
       <section class="section section-dark" aria-labelledby="daynight-title">
         <div class="container split">
-          <img class="split__photo" src="/snuffle-demo/img/cafe-14-snuffle-wine-bar.webp" alt="A glass of wine at the Snuffle wine bar" width="1670" height="933" />
+          <img class="split__photo" src="/snuffle-demo/img/cafe-14-snuffle-wine-bar-720.webp" srcset="/snuffle-demo/img/cafe-14-snuffle-wine-bar-480.webp 480w, /snuffle-demo/img/cafe-14-snuffle-wine-bar-720.webp 720w, /snuffle-demo/img/cafe-14-snuffle-wine-bar-1080.webp 1080w" sizes="(max-width: 768px) 100vw, 565px" alt="A glass of wine at the Snuffle wine bar" width="1670" height="933" loading="lazy" decoding="async" />
           <div class="split__copy">
             <p class="eyebrow eyebrow--on-dark">After dark</p>
             <h2 class="h2" id="daynight-title">Café by day, wine bar by night</h2>
@@ -195,7 +254,7 @@
               <a class="btn btn--outline" href="tel:+442033437419">Call 020 3343 7419</a>
             </div>
           </div>
-          <img class="split__photo" src="/snuffle-demo/img/cafe-15-spaniel-off-lead-garden-snuffle-1024x566.webp" alt="A spaniel enjoying the off-lead garden at Snuffle" width="1024" height="566" />
+          <img class="split__photo" src="/snuffle-demo/img/cafe-15-spaniel-off-lead-garden-snuffle-1024x566-720.webp" srcset="/snuffle-demo/img/cafe-15-spaniel-off-lead-garden-snuffle-1024x566-480.webp 480w, /snuffle-demo/img/cafe-15-spaniel-off-lead-garden-snuffle-1024x566-720.webp 720w" sizes="(max-width: 768px) 100vw, 565px" alt="A spaniel enjoying the off-lead garden at Snuffle" width="1024" height="566" loading="lazy" decoding="async" />
         </div>
       </section>
 
@@ -208,7 +267,7 @@
               <p class="cta__lead">Drop your dog off for a groom and settle in with a coffee while they're looked after.</p>
             </div>
             <div class="hero__actions">
-              <a class="btn btn--primary" href="/snuffle-demo/contact/">Book a groom</a>
+              <a class="btn btn--primary" href="/snuffle-demo/book/">Book a groom</a>
               <a class="btn btn--light" href="/snuffle-demo/dog-grooming-london/">Grooming prices</a>
             </div>
           </div>
