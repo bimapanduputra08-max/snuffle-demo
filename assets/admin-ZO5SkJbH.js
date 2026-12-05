@@ -1,4 +1,4 @@
-import{l as f,h as S,s as v,r as x}from"./tokens-BAtRXKjl.js";const b=document.getElementById("admin-root");let t=f(),u="business",$=S()?"Editing content saved in this browser.":"Editing default content. Changes are saved to this browser only.";function p(e){return String(e??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function g(e,a){return a.split(".").reduce((s,n)=>s==null?s:s[n],e)}function q(e,a,s){const n=a.split(".");let r=e;for(let o=0;o<n.length-1;o++)r=r[n[o]];r[n[n.length-1]]=s}function i(e,a,s,n={}){const r=n.required?' <em class="adm-req">*</em>':"";return`<label class="adm-field"><span class="adm-label">${e}${r}</span>
+import{l as f,h as S,s as v,r as x}from"./tokens-0L2b6AcW.js";const b=document.getElementById("admin-root");let t=f(),u="business",$=S()?"Editing content saved in this browser.":"Editing default content. Changes are saved to this browser only.";function p(e){return String(e??"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;")}function g(e,a){return a.split(".").reduce((s,n)=>s==null?s:s[n],e)}function q(e,a,s){const n=a.split(".");let r=e;for(let o=0;o<n.length-1;o++)r=r[n[o]];r[n[n.length-1]]=s}function i(e,a,s,n={}){const r=n.required?' <em class="adm-req">*</em>':"";return`<label class="adm-field"><span class="adm-label">${e}${r}</span>
     <input class="adm-input" data-field="${a}" type="${n.type||"text"}" value="${p(s)}" /></label>`}function _(e,a,s,n={}){const r=n.required?' <em class="adm-req">*</em>':"";return`<label class="adm-field"><span class="adm-label">${e}${r}</span>
     <textarea class="adm-input" data-field="${a}" rows="${n.rows||3}">${p(s)}</textarea></label>`}function l(e,a,s,n){const r=(s||[]).map((o,d)=>`
     <div class="adm-card-row">
@@ -74,7 +74,7 @@ import{l as f,h as S,s as v,r as x}from"./tokens-BAtRXKjl.js";const b=document.g
           <p class="adm-brand__note">Demo CMS — data is only stored in this browser, not a database.</p>
         </div>
         <div class="adm-top__actions">
-          <a class="adm-btn adm-btn--ghost" href="/" target="_blank" rel="noopener">View site</a>
+          <a class="adm-btn adm-btn--ghost" href="/snuffle-demo/" target="_blank" rel="noopener">View site</a>
           <button class="adm-btn adm-btn--ghost" type="button" data-action="preview">Preview</button>
           <button class="adm-btn adm-btn--ghost" type="button" data-action="reset">Reset to default</button>
           <button class="adm-btn adm-btn--primary" type="button" data-action="save">Save changes</button>
